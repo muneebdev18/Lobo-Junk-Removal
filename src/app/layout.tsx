@@ -50,14 +50,23 @@ export const metadata: Metadata = {
       "Junk removal, property cleanup, hauling, and dumpster trailer rentals across the South Bay. Same-day service, affordable pricing, eco-friendly disposal.",
     type: "website",
     locale: "en_US",
+    siteName: "LOBO Junk Removal",
+    url: "/",
     images: [
       {
-        url: "https://images.pexels.com/photos/29174548/pexels-photo-29174548.jpeg?auto=compress&cs=tinysrgb&w=1200",
-        width: 1200,
-        height: 800,
-        alt: "LOBO dump truck on a job site",
+        url: "/LOBO-og.jpg",
+        width: 1536,
+        height: 1024,
+        alt: "LOBO Junk Removal",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "LOBO Junk Removal — Let Us Handle the Junk!",
+    description:
+      "Junk removal, property cleanup, hauling, and dumpster trailer rentals across the South Bay. Same-day service, affordable pricing, eco-friendly disposal.",
+    images: ["/LOBO-og.jpg"],
   },
 };
 
